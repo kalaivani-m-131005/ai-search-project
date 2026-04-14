@@ -35,3 +35,12 @@ Output: Artificial Intelligence is the simulation of human intelligence.
 - Sentence Transformers
 - NumPy
 This project demonstrates vector search similar to Endee vector database workflow including embeddings and retrieval.
+
+## Demo
+
+Input: What is AI?  
+Output: Machine Learning is a subset of AI.
+
+---
+
+This project demonstrates a simplified implementation of vector search similar to Endee vector database workflows.
